@@ -1,6 +1,29 @@
+# Visual Studio
 .vs/
+
+# Build results
 bin/
 obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# User-specific files
 *.user
 *.suo
+
+# Logs
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Test Results
+[Tt]est[Rr]esult*/
+
+# App settings (optional - remove if you want to upload them)
 appsettings.json
+appsettings.Development.json
